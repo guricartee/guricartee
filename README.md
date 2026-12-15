@@ -85,7 +85,7 @@ Busco constantemente aprimorar minhas habilidades através de projetos práticos
 
   Projeto desenvolvido em Java para registrar entrada e saída de alunos utilizando QR Code com banco de dados MySQL integrado.
 
-- 📲 [Dashboard de Recursos Humanos](https://github.com/guricartee/dashboard-rh)
+- 📲 [Dashboard de Métricas de Qualidade de Software](https://github.com/guricartee/dashboard-rh)
 
   Dashboard de Insights de RH desenvolvido em Python utilizando Pandas, Matplotlib e Streamlit para análise de dados de funcionários.
 

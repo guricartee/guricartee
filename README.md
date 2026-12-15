@@ -87,8 +87,7 @@ Busco constantemente aprimorar minhas habilidades através de projetos práticos
 
 - 📲 [Dashboard de Métricas de Qualidade de Software](https://github.com/guricartee/dashboard-rh)
 
- Dashboard interativo de métricas de qualidade de software para uma plataforma fictícia de pagamentos Pix. Projeto acadêmico baseado em GQM, DORA, SRE e ISO/IEC 25010, desenvolvido com HTML, JavaScript e     
- Chart.js para monitoramento de desempenho, confiabilidade, segurança e qualidade.
+     Dashboard interativo de métricas de qualidade de software para uma plataforma fictícia de pagamentos Pix. Projeto acadêmico baseado em GQM, DORA, SRE e ISO/IEC 25010, desenvolvido com HTML, JavaScript e Chart.js para monitoramento de desempenho, confiabilidade, segurança e qualidade.
 
 - 📲 [Dashboard Campeonato Brasileiro 2003 - 2024](https://github.com/guricartee/dashboard-brasileirao)
 

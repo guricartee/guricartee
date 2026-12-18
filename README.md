@@ -19,11 +19,11 @@ Fora do trabalho, monto labs de Active Directory, redes e automação pra pratic
 
 <p align="center">
 <a href="https://www.linkedin.com/in/guricarte">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="Gmail" />
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="Linkedin" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:gustavoricarte12271227@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" alt="Linkedin"/>
+  <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail"/>
 </a>
 </p>
 
@@ -56,7 +56,7 @@ Fora do trabalho, monto labs de Active Directory, redes e automação pra pratic
 
 ## 🛠️ Ferramentas
 <p align="center" > 
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,pycharm,vscode,figma,linux" />
+  <img src="https://skillicons.dev/icons?i=powershell,windows,linux,mongodb,mysql,postgres,sqlite,firebase,pycharm,vscode" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient" />

@@ -87,7 +87,7 @@ Fora do trabalho, monto labs de Active Directory, redes e automação pra pratic
 
 - Engenharia de software  
 - PowerShell  
-- JavaScript
+- Boas práticas de Service Desk: ITIL e gestão de chamados
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient" />
 
 

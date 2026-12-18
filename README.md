@@ -72,15 +72,13 @@ Fora do trabalho, monto labs de Active Directory, redes e automação pra pratic
 ### 🎧 Suporte e Dados
 - [**Painel de chamados de TI**](https://github.com/guricartee/painel-de-chamados-tecnologia) — Looker Studio + Google Sheets para acompanhar chamados
 - [**Métricas de qualidade de software**](https://github.com/guricartee/dashboard-metricas-qualidade-software) — Dashboard de um sistema Pix fictício (HTML, JS, Chart.js)
+- [**Dashboard de RH**](https://github.com/guricartee/dashboard-recursos-humanos) — Métricas de funcionários e folha (Python, Pandas, Streamlit, FastAPI)
+- [**Dashboard Brasileirão 2003–2024**](https://github.com/guricartee/dashboard-brasileirao) — Histórico dos pontos corridos (Looker Studio)
 
-<details>
-<summary><b>💻 Desenvolvimento e outros (ver mais)</b></summary>
-
+### 💻 Desenvolvimento
 - [**Sistema de presença com QR Code**](https://github.com/guricartee/sistema-presenca-qrcode-java) — Java + MySQL
-- [**Dashboard Brasileirão 2003–2024**](https://github.com/guricartee/dashboard-brasileirao) — Looker Studio
+- [**Matemática com Python**](https://github.com/guricartee/matematica-com-python) — Modelos matemáticos (linear, exponencial, log, quadrático) aplicados a problemas de engenharia
 - [**Portfólio profissional**](https://github.com/guricartee/Portfolio-site) — Astro, TypeScript e Docker
-
-</details>
   
   
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient" />

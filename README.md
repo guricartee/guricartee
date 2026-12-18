@@ -12,6 +12,7 @@
 Atualmente cursando Análise e Desenvolvimento de Sistemas na Universidade São Judas Tadeu. 
 Tenho interesse em suporte técnico, banco de dados e infraestrutura. 
 Proatividade, empenho e comunicação em projetos acadêmicos são meus pontos fortes, sempre visando um desenvolvimento eficaz.
+Atuo com helpdesk, atendimento de chamados e infraestrutura.
 Fora do trabalho, monto labs de Active Directory, redes e automação pra praticar o que vejo no dia a dia.
 </p>
 

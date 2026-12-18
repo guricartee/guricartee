@@ -104,7 +104,7 @@ Fora do trabalho, monto labs de Active Directory, redes e automação pra pratic
  ##  📚 Em aprendizado
 
 - Engenharia de software  
-- User Interface / User Experience   
+- PowerShell  
 - JavaScript
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient" />
 

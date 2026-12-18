@@ -39,9 +39,13 @@ Fora do trabalho, monto labs de Active Directory, redes e automação pra pratic
 | Área            | Habilidades |
 |-----------------|-------------|
 |  Idiomas      | Português e Inglês|
-|  Suporte Técnico | Active Directory, Anydesk, Windows, Linux, Redes e Microsoft 365 |
-|  Banco de Dados |SQL e NoSQL |
-|  Office       | Word, Excel, Power BI, PowerPoint|
+| Suporte | Help Desk, Service Desk, troubleshooting, atendimento a chamados |
+| Sistemas |  Windows 10/11, Windows Server, Linux |
+| Infraestrutura | Active Directory, GPO, usuários e permissões |
+| Redes | TCP/IP, DNS, DHCP, VLAN, NAT, ACL |
+| Ferramentas | AnyDesk, Microsoft 365, VirtualBox | 
+| Banco de Dados |SQL e NoSQL |
+| Office e Dados      | Word, Excel, Power BI, PowerPoint|
 
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient" />

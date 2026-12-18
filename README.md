@@ -38,7 +38,7 @@ Fora do trabalho, monto labs de Active Directory, redes e automação pra pratic
 | Área            | Habilidades |
 |-----------------|-------------|
 |  Idiomas      | Português e Inglês|
-|  Suporte Técnico | Active Directory, Anydesk, Windows e Linux |
+|  Suporte Técnico | Active Directory, Anydesk, Windows, Linux, Redes e Microsoft 365 |
 |  Banco de Dados |SQL e NoSQL |
 |  Office       | Word, Excel, Power BI, PowerPoint|
 

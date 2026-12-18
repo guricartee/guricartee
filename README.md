@@ -38,9 +38,9 @@ Fora do trabalho, monto labs de Active Directory, redes e automação pra pratic
 | Área            | Habilidades |
 |-----------------|-------------|
 |  Idiomas      | Português e Inglês|
-|  Office       | Word, Excel, Power BI, PowerPoint|
-|  Banco de Dados |SQL e NoSQL |
 |  Suporte Técnico | Active Directory, Anydesk, Windows e Linux |
+|  Banco de Dados |SQL e NoSQL |
+|  Office       | Word, Excel, Power BI, PowerPoint|
 
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient" />

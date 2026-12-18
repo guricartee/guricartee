@@ -81,7 +81,7 @@ Busco constantemente aprimorar minhas habilidades através de projetos práticos
 
     Painel desenvolvido no Google Looker Studio, integrado a uma planilha do Google Sheets, para monitoramento e análise de chamados de Tecnologia.
 
- - 📲 [Dashboard de Métricas de Qualidade de Software](https://github.com/guricartee/dashboard-rh)
+ - 📲 [Dashboard de Métricas de Qualidade de Software](https://github.com/guricartee/dashboard-metricas-qualidade-software)
 
      Dashboard interativo de métricas de qualidade de software para uma plataforma fictícia de pagamentos Pix. Projeto acadêmico baseado em GQM, DORA, SRE e ISO/IEC 25010, desenvolvido com HTML, JavaScript e Chart.js para monitoramento de desempenho, confiabilidade, segurança e qualidade.
      
